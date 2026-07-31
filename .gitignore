@@ -1,7 +1,6 @@
 **pycache**/
 *.py[cod]
 .venv/
-outputs/*.mp4
 ThermalDataset.rar
 .vscode/
 ThermalDataset/
