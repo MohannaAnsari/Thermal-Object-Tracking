@@ -1,0 +1,11 @@
+{
+  "percentile": 91.0,
+  "min_area": 160,
+  "max_area": 15000,
+  "min_width": 12,
+  "min_height": 8,
+  "max_aspect": 5.5,
+  "roi_top": 0.32,
+  "close_size": 1,
+  "box_scale": 1.4
+}

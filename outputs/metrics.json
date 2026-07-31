@@ -1,0 +1,19 @@
+{
+  "ground_truth_objects": 23000,
+  "true_positives": 9368,
+  "false_positives": 6231,
+  "false_negatives": 13632,
+  "id_switches": 119,
+  "precision": 0.6005513173921405,
+  "recall": 0.40730434782608693,
+  "f1": 0.48540117619627454,
+  "mota": 0.13121739130434784,
+  "motp_iou": 0.6870179304218414,
+  "train_sequence": "myCAR_airport_3-dataset2",
+  "test_sequence": "myCAR_airport_3_dataset1",
+  "train_frames": 359,
+  "test_frames": 359,
+  "calibration_f10_at_iou_0.5": 0.48419279606115573,
+  "runtime_seconds": 11.337664769002004,
+  "processing_fps": 31.664368925559696
+}
